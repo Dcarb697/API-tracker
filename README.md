@@ -13,7 +13,7 @@ A web application designed to monitor the uptime and response times of various A
 
 ## Prerequisites
 
-Before running the project, ensure you have the following software installed on your system:
+Before running the project, have the following software installed on your system:
 
 1. **Git** (for cloning the repository)
 2. **Python 3.8 or higher** 
