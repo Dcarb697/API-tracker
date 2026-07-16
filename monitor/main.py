@@ -11,10 +11,10 @@ import json
 
 app = FastAPI()
 
-# Dynamically get the directory where this script is located
+# Get the directory where the script is located
 BASE_DIR = Path(__file__).parent.resolve()
 
-# File to store targets (now points to the monitor folder)
+# File to store targets
 TARGETS_FILE = BASE_DIR / "targets.json"
 
 # Default targets (used if file doesn't exist)
@@ -112,7 +112,7 @@ async def delete_target(target: DeleteTarget):
     else:
         return {"message": "Target not found", "success": False}
 
-# Mount static files (points to the monitor folder)
+# Mount static files
 app.mount("/", StaticFiles(directory=str(BASE_DIR), html=True), name="static")
 
 # Handle favicon requests to prevent 404 errors
