@@ -26,7 +26,7 @@ Before running the project, have the following software installed on your system
 1. Open PowerShell or Command Prompt.
 2. Clone the repository and navigate into the directory:
    ```powershell
-   git clone <your-repository-url>
+   git clone https://github.com/Dcarb697/API-tracker
    cd RUST_API_JS_WEBSITE
    ```
 3. Set up the Python virtual environment:
@@ -41,7 +41,7 @@ Before running the project, have the following software installed on your system
 1. Open your terminal.
 2. Clone the repository and navigate into the directory:
    ```bash
-   git clone <your-repository-url>
+   git clone https://github.com/Dcarb697/API-tracker
    cd RUST_API_JS_WEBSITE
    ```
 3. Set up the Python virtual environment:
@@ -65,7 +65,7 @@ To run this on an Android device, you will need the **Termux** app (preferably f
    ```
 3. Clone the repository and navigate into the directory:
    ```bash
-   git clone <your-repository-url>
+   git clone https://github.com/Dcarb697/API-tracker
    cd RUST_API_JS_WEBSITE
    ```
 4. Set up the Python virtual environment:
